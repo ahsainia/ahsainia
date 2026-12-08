@@ -11,7 +11,7 @@
 
 ### ⚡ Projet phare : [la consommation électrique française](https://github.com/ahsainia/conso-electrique-france)
 
-Mon premier projet data, parti de zéro : terminal, git, pandas et scikit-learn appris en six jours. La question de départ : un modèle fait maison peut-il prévoir la consommation du pays aussi bien que RTE ?
+Mon premier projet data, parti de zéro : terminal, git, pandas et scikit-learn appris en autonomie. La question de départ : un modèle fait maison peut-il prévoir la consommation du pays aussi bien que RTE ?
 
 | | Erreur moyenne (J+1) |
 |---|---|
